@@ -6,6 +6,7 @@ WORD_SIZE = 16
 FIRST_NOT_RESERVED_ADDRESS = 16
 SYMBOL_REGEX = re.compile(r"^[a-zA-Z_.$:][a-zA-Z0-9_.$:]*$")
 MAX_A_CONSTANT = 2**15 - 1
+HACH_BIN_EXTENSION = ".hack"
 
 class InstructionType(Enum):
     A = "A"
